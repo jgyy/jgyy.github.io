@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeffrey Goh - 42 Singapore | Level 21.10</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Outfit:wght@300;400;600;800&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="label">42 SINGAPORE</div>
+                    <h1 class="hero-title">
+                        JEFFREY GOH
+                        <span class="title-highlight">YONG YU</span>
+                    </h1>
+                    <p class="hero-subtitle">Software Engineer • Peer-to-Peer Learning • System Programming</p>
+                </div>
+
+                <div class="level-display">
+                    <div class="level-label">CURRENT LEVEL</div>
+                    <div class="level-number">
+                        <span class="level-current">21.10</span>
+                        <span class="level-max">/21.00</span>
+                    </div>
+                    <div class="level-bar">
+                        <div class="level-progress" data-progress="100.5"></div>
+                    </div>
+                    <div class="level-status">ADVANCED CURRICULUM</div>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" data-count="32">0</div>
+                    <div class="stat-label">Projects Passed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="100">0</div>
+                    <div class="stat-label">Common Core %</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="2">0</div>
+                    <div class="stat-label">Internships</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="27">0</div>
+                    <div class="stat-label">In Progress</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">01</span>
+                SKILL DOMAINS
+            </h2>
+
+            <div class="skills-grid">
+                <div class="skill-category" data-skill="algorithms">
+                    <div class="skill-header">
+                        <h3>Algorithms & AI</h3>
+                        <div class="skill-badge">CORE</div>
+                    </div>
+                    <p>Standard algorithms on data structures: searching, sorting, insertion, deletion, balance on arrays, linked lists, trees. State machine and asynchronous management.</p>
+                </div>
+
+                <div class="skill-category" data-skill="graphics">
+                    <div class="skill-header">
+                        <h3>Graphics</h3>
+                        <div class="skill-badge">SPECIALIZED</div>
+                    </div>
+                    <p>Image management, RGB processing, window system interaction, event handling from keyboard and mouse, callback programming and event loops.</p>
+                </div>
+
+                <div class="skill-category" data-skill="imperative">
+                    <div class="skill-header">
+                        <h3>Imperative Programming</h3>
+                        <div class="skill-badge">CORE</div>
+                    </div>
+                    <p>C programming fundamentals: syntax, memory management, data structures, linked lists, trees, standard library implementation.</p>
+                </div>
+
+                <div class="skill-category" data-skill="oop">
+                    <div class="skill-header">
+                        <h3>Object-Oriented Programming</h3>
+                        <div class="skill-badge">CORE</div>
+                    </div>
+                    <p>C++ principles: classes, namespaces, memory management, inheritance, abstraction, templates, STL usage.</p>
+                </div>
+
+                <div class="skill-category" data-skill="system">
+                    <div class="skill-header">
+                        <h3>System Programming</h3>
+                        <div class="skill-badge">SPECIALIZED</div>
+                    </div>
+                    <p>Unix system interactions: system calls, filesystem management, process control, IPC (pipes, signals), network communication (TCP/UDP).</p>
+                </div>
+
+                <div class="skill-category" data-skill="web">
+                    <div class="skill-header">
+                        <h3>Web Development</h3>
+                        <div class="skill-badge">SPECIALIZED</div>
+                    </div>
+                    <p>Client-server architecture, HTTP protocol, full-stack technologies (HTML/CSS/JS), backend frameworks (Django, Rails, Symfony, Node), MVC pattern.</p>
+                </div>
+
+                <div class="skill-category" data-skill="network">
+                    <div class="skill-header">
+                        <h3>Network & SysAdmin</h3>
+                        <div class="skill-badge">CORE</div>
+                    </div>
+                    <p>Computer networking fundamentals, Linux system administration, security configuration, network services deployment.</p>
+                </div>
+
+                <div class="skill-category" data-skill="collaboration">
+                    <div class="skill-header">
+                        <h3>Group & Interpersonal</h3>
+                        <div class="skill-badge">SOFT SKILL</div>
+                    </div>
+                    <p>Collaboration, relationship management, group dynamics, handling various interaction scenarios including conflict resolution.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">02</span>
+                    PROJECT TIMELINE
+                </h2>
+
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">ALL</button>
+                    <button class="filter-btn" data-filter="pass">PASSED</button>
+                    <button class="filter-btn" data-filter="bonus">WITH BONUS</button>
+                    <button class="filter-btn" data-filter="progress">IN PROGRESS</button>
+                    <button class="filter-btn" data-filter="failed">FAILED</button>
+                </div>
+            </div>
+
+            <div class="timeline-label">COMMON CORE (100% Complete)</div>
+            <div class="projects-grid" id="commonCoreProjects">
+            </div>
+
+            <div class="timeline-label">42 ADVANCED (In Progress)</div>
+            <div class="projects-grid" id="advancedProjects">
+            </div>
+        </div>
+    </section>
+
+    <section class="experience">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">03</span>
+                PROFESSIONAL EXPERIENCE
+            </h2>
+
+            <div class="experience-grid">
+                <div class="experience-card">
+                    <div class="exp-header">
+                        <div class="exp-company">Government Technology Agency</div>
+                        <div class="exp-badge pass">PASS WITH BONUS</div>
+                    </div>
+                    <div class="exp-details">
+                        <div class="exp-duration">6 months • Jan 2025</div>
+                        <div class="exp-skills">Company experience • Group & interpersonal</div>
+                    </div>
+                </div>
+
+                <div class="experience-card">
+                    <div class="exp-header">
+                        <div class="exp-company">Aprisium Pte Ltd</div>
+                        <div class="exp-badge pass">PASS WITH BONUS</div>
+                    </div>
+                    <div class="exp-details">
+                        <div class="exp-duration">6 months • Jul 2025</div>
+                        <div class="exp-skills">Company experience • Group & interpersonal</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="journey-summary">
+                <div class="journey-item">
+                    <div class="journey-label">SELECTED</div>
+                    <div class="journey-value">August 2023</div>
+                </div>
+                <div class="journey-item">
+                    <div class="journey-label">STARTED</div>
+                    <div class="journey-value">September 05, 2023</div>
+                </div>
+                <div class="journey-item">
+                    <div class="journey-label">STATUS</div>
+                    <div class="journey-value">ADVANCED CURRICULUM</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <h3>42 SINGAPORE</h3>
+                    <p>Singapore University of Technology and Design<br>8 Somapah Rd, Singapore 487372</p>
+                </div>
+                <div class="footer-cert">
+                    <p class="cert-text">Certified by Koh Chye Soon, Head of 42 Singapore</p>
+                    <p class="cert-date">December 28, 2025</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
